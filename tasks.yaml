@@ -1,0 +1,56 @@
+# Your tasks and to-dos
+#
+# Items show in the task list by default.
+# Add +calendar to also show on the calendar.
+
+default: task
+
+items:
+  # Undated to-dos (always shown in task list)
+  - Review project documentation
+  - Update team wiki
+  - Sort email inbox
+
+  # Tasks with dates
+  - 2026-12-05 Submit expense report
+  - 2026-12-08 Book flights for conference
+  - 2026-12-12 Send holiday cards
+
+  # Tasks with times (shown in task list with time)
+  - Mon 08:30 Pay bills
+  - Thu 15:00 Submit timesheet
+
+  # Recurring tasks
+  - Daily Take vitamins
+  - Daily 21:00 Review tomorrow's schedule
+  - Mon,Wed Water plants
+  - Weekly Clean bathroom
+  - Weekly Fri Review the week
+  - Monthly 1st Review monthly goals
+  - Monthly last Backup files
+
+  # Tasks with limits
+  - Mon,Wed,Fri 06:30 Morning run from 2026-12-02 for 4 weeks
+  - Weekly Meal prep for 8 weeks from 2026-12-07
+
+---
+# Work tasks
+default: task
+
+items:
+  - Review pull requests
+  - Update project status
+  - 2026-12-10 Prepare presentation
+  - 2026-12-18 Code review for feature X
+  - Weekly Mon Plan the week
+  - Monthly 1st Mon Team retrospective
+
+---
+# Personal projects
+default: task
+
+items:
+  - Learn Python decorators
+  - Fix garden fence
+  - 2026-12-15 Renew passport
+  - 2026-12-20 Buy holiday gifts

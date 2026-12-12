@@ -1,0 +1,26 @@
+# Python virtual environment
+venv/
+*.pyc
+__pycache__/
+
+# Generated outputs
+*.md
+*.txt
+*.svg
+!README.md
+
+# Google Calendar import
+google.yaml
+*.ics
+*ics-url*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

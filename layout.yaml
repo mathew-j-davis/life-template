@@ -1,0 +1,49 @@
+# Your custom settings for plan calendar
+#
+# Only include settings you want to change from the base (../life/calendar/layout.yaml).
+# This file is layered on top of the base settings.
+
+# Date range
+start: 2026-12-03                # First day to show (required if not using --range)
+weeks: 4                         # Number of weeks (or use: end: 2026-12-31, or: days: 28)
+
+# Arrangement
+# arrange: weeks                 # weeks | calendar | column | row
+# week_start: monday             # monday | sunday
+
+# Size and hours
+# size:
+#   cell_width: 32               # Characters per week column
+#   day_start: 6                 # First hour shown (6 = 6am)
+#   day_end: 24                  # Last hour shown (24 = midnight)
+#   rows_per_hour: 1             # 1, 2 (half-hours), 3, 4, or 6
+
+# All-day events
+# all_day:
+#   lines: 2                     # Lines reserved at top of each day
+#   overflow: more               # more (count extras) | grow (make all squares taller)
+
+# Labels and formatting
+labels:
+  time_style: 24h                # 24h | 12h
+#   show_times: true
+#   month_header: full           # full | short | none
+#   week_header: range           # range | none (only for weeks arrangement)
+
+# Task list format
+# task_list:
+#   layout: summary              # summary (grouped) | weekly (checklist per week)
+#   heading: Tasks
+
+# Handling long names, clashes, and events outside hours
+# spillover:
+#   long_names: truncate         # truncate | wrap | widen
+#   clashes: stack               # stack | join | count
+#   outside_hours: edge          # edge (show with ↑/↓) | hide
+
+# SVG output settings (for --format svg)
+# svg:
+#   square_width: 300            # Width of each day square (pixels)
+#   square_height: 400           # Height of each day square (pixels)
+#   font_size: 12
+#   gap: 14                      # Space between squares

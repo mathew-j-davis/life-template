@@ -1,0 +1,49 @@
+# Your events and appointments
+#
+# Items show on the calendar by default.
+# Add +task to also show in the task list.
+
+default: calendar
+
+items:
+  # Recurring work schedule
+  - Mon-Fri 09:00-17:15 Work
+
+  # Regular meetings
+  - Mon 09:30-10:00 Team standup
+  - Wed 14:00-15:00 Project review
+
+  # Regular activities
+  - Mon,Wed,Fri 07:00-08:00 Gym
+  - Tue,Thu 18:00-19:00 Language class
+
+  # One-off appointments
+  - 2026-12-10 14:00-15:00 Dentist +task
+  - 2026-12-15 10:00 Client meeting +calendar +task
+
+  # All-day events
+  - 2026-12-25 Christmas
+  - 2026-12-31..2027-01-02 New Year holiday
+
+  # Weekly routines
+  - Weekly Review weekly tasks +calendar +task
+  - Weekly Fri 16:00 Team social
+
+# Add more event categories with separate documents
+---
+# Personal events
+default: calendar
+
+items:
+  - Sat 08:00-10:00 Farmers market
+  - Sun 10:00-12:00 Family brunch
+  - 12-25 Alice's birthday
+
+---
+# Events that are also tasks
+default: [calendar, task]
+
+items:
+  - 2026-12-20 Submit quarterly report
+  - Monthly 1 Pay rent
+  - Monthly 15 Review budget

@@ -1,0 +1,23 @@
+# Options for make_calendar.py, read with @plan.args
+#
+# Run from this folder:
+#   python3 ../life/calendar/make_calendar.py @plan.args -o plan.md
+#
+# Paths are relative to the folder you run from; ~ is your home folder.
+# Lines starting with # are comments.
+
+# Settings files (in order: later files override earlier ones)
+--config ../life/calendar/layout.yaml     # Base settings from repo
+--config layout.yaml                      # Your custom settings on top
+
+# Data files (your events and tasks, in order)
+events.yaml
+tasks.yaml
+
+# Optional: Import from Google Calendar
+# Uncomment after running import_ics.py (see README.md)
+# google.yaml
+
+# Optional: Use repo's example data
+# ../life/calendar/birthdays.yaml
+# ../life/calendar/publicholidays.yaml
